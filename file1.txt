@@ -1,0 +1,1 @@
+To install NumPy and Pandas on Windows 11, open Command Prompt (cmd) and use pip, Python's package manager. Run pip install numpy and pip install pandas. Ensure Python is installed and added to your system PATH during setup. Using a virtual environment is recommended for better project management.
